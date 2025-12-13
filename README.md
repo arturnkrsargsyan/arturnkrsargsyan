@@ -32,7 +32,7 @@ Passionate about clean architecture, maintainable code, and smooth user experien
 - No, I don’t feel bad for using AI for a simple task
 - Yes, I use AI tools a lot
 - Yes, I use Cursor AI in my regular job, especially for legacy and unfamiliar code
-- Yes, my LinkedIn location is set to Germany — it matches my preferred timezone and current client location
+- Yes, my LinkedIn location is set to Germany, but I'm in Armenia — it matches my preferred timezone and current client location
 - Yes, I’m 19
 - Yes, I don’t have a degree, and no, I don’t think I need one (at least for now)
 - Yes, it’s true — I have almost 4 years of experience
