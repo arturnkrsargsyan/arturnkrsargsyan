@@ -23,7 +23,7 @@ Passionate about clean architecture, maintainable code, and smooth user experien
 - Flutter Developer / Mobile Engineer (Android & iOS)
 - Building scalable apps
 - Improving performance
-- Shipping MVPs quickly
+- Long Term Project
 
 
 ## FAQ
@@ -37,3 +37,4 @@ Passionate about clean architecture, maintainable code, and smooth user experien
 - Yes, I don’t have a degree, and no, I don’t think I need one (at least for now)
 - Yes, it’s true — I have almost 4 years of experience
 - Yes, all I’ve done my life is learn how to code
+- No, I've never used AI tools in an interview, I find interesting to be in the interview and my knowneldge being questioned
