@@ -30,8 +30,8 @@ Passionate about clean architecture, maintainable code, and smooth user experien
 
 - Yes, I wrote this using AI
 - No, I don’t feel bad for using AI for a simple task
-- Yes, I use AI tools a lot
-- Yes, I use AI in my regular job, especially for legacy and unfamiliar code
+- Yes, I work with AI tools a lot
+- Yes, I work with AI in my regular job, especially for legacy and unfamiliar code
 - Yes, my LinkedIn location is set to Germany, but I'm in Armenia — it matches my preferred timezone and current client location
 - Yes, I’m 20
 - Yes, I don’t have a degree, and no, I don’t think I need one (at least for now)
